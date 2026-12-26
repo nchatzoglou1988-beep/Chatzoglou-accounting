@@ -44,6 +44,39 @@ GFAQ = [
   ('Πόσο κοστίζει;', 'Το κόστος εξαρτάται από τον τύπο της επιχείρησης και τον όγκο των παραστατικών. Μετά από μια σύντομη γνωριμία σας δίνουμε σαφή προσφορά.'),
 ]
 
+# Σελίδες προσφοράς: για πελάτες από όλη την Ελλάδα, εξ αποστάσεως.
+# (slug, σύντομος τίτλος, εικονίδιο, kicker, H1, περιγραφή, τίτλος λίστας, λίστα, βήματα, ερωτήσεις, θέμα φόρμας)
+TALK = ('Δωρεάν πρώτη συζήτηση', 'Μας λέτε τι κάνετε και τι σας απασχολεί. Χωρίς χρέωση και χωρίς δέσμευση.')
+OFFERS = [
+  ('logistis-ex-apostaseos', 'Λογιστής εξ αποστάσεως', '🇬🇷', 'ΣΕ ΟΛΗ ΤΗΝ ΕΛΛΑΔΑ', 'Λογιστής <span>εξ αποστάσεως</span> για ελεύθερους επαγγελματίες',
+   'Λογιστική παρακολούθηση για ατομικές επιχειρήσεις και ελεύθερους επαγγελματίες σε όλη την Ελλάδα, χωρίς να έρχεστε στο γραφείο.',
+   'Τι κάνουμε από απόσταση',
+   ['Τήρηση βιβλίων και δηλώσεις ΦΠΑ', 'myDATA: διαβίβαση και έλεγχος αποκλίσεων', 'Φορολογική δήλωση επιχείρησης και ατομική (Ε1, Ε3)', 'ΕΦΚΑ: κατηγορία, εισφορές και ρυθμίσεις', 'Ενημέρωση για κάθε προθεσμία πριν λήξει'],
+   [TALK, ('Σαφής προσφορά', 'Σας λέμε τι αναλαμβάνουμε και πόσο κοστίζει, πριν ξεκινήσουμε.'), ('Εξουσιοδότηση', 'Μας δίνετε πρόσβαση ως λογιστές σας μέσα από το myAADE. Σας καθοδηγούμε στο τηλέφωνο.'), ('Συνεργασία', 'Στέλνετε τα παραστατικά ηλεκτρονικά ή με φωτογραφία από το κινητό.')],
+   [('Χρειάζεται να έρθω στην Κοζάνη;', 'Όχι για τις συνηθισμένες εργασίες. Αν κάτι απαιτεί φυσική παρουσία σε υπηρεσία, σας το λέμε από πριν.'),
+    ('Για ποιους ταιριάζει;', 'Κυρίως για όσους εκδίδουν παραστατικά ηλεκτρονικά: ελεύθερους επαγγελματίες, παροχή υπηρεσιών, e-shop και δημιουργούς περιεχομένου.'),
+    ('Πόσο κοστίζει;', 'Εξαρτάται από τη δραστηριότητα και τον όγκο των παραστατικών. Μετά την πρώτη συζήτηση, που είναι δωρεάν, σας δίνουμε σαφή προσφορά.')],
+   'Λογιστής εξ αποστάσεως'),
+  ('paketo-neas-epixeirisis', 'Πακέτο νέας επιχείρησης', '🚀', 'ΝΕΕΣ ΕΠΙΧΕΙΡΗΣΕΙΣ', 'Πακέτο <span>νέας επιχείρησης</span>',
+   'Ανοίγετε ατομική επιχείρηση; Έναρξη, ΕΦΚΑ, myDATA και υποστήριξη στους πρώτους μήνες, όλα μαζί, σε όλη την Ελλάδα.',
+   'Τι περιλαμβάνει',
+   ['Συζήτηση για τη μορφή της επιχείρησης πριν την έναρξη', 'Επιλογή ΚΑΔ και έναρξη εργασιών', 'Εγγραφή στον ΕΦΚΑ και επιλογή ασφαλιστικής κατηγορίας', 'Οργάνωση τιμολόγησης και myDATA', 'Υποστήριξη στις πρώτες δηλώσεις και προθεσμίες'],
+   [TALK, ('Σχέδιο έναρξης', 'Σας γράφουμε τι χρειάζεται, με ποια σειρά και τι κοστίζει.'), ('Έναρξη', 'Αναλαμβάνουμε τη διαδικασία και σας εξηγούμε κάθε βήμα.'), ('Πρώτοι μήνες', 'Ελέγχουμε μαζί τα πρώτα παραστατικά και τις πρώτες δηλώσεις.')],
+   [('Να μιλήσουμε πριν ή μετά την έναρξη;', 'Καλύτερα πριν. Η επιλογή ΚΑΔ, η ημερομηνία έναρξης και η ασφαλιστική κατηγορία επηρεάζουν το τι θα πληρώσετε.'),
+    ('Έχω ήδη κάνει έναρξη. Με αφορά;', 'Ναι. Ελέγχουμε αν όλα έγιναν σωστά και συνεχίζουμε από εκεί.'),
+    ('Γίνεται χωρίς να έρθω στο γραφείο;', 'Για ατομική επιχείρηση, στις περισσότερες περιπτώσεις ναι. Αν η δραστηριότητά σας χρειάζεται ειδική άδεια ή παρουσία σε υπηρεσία, σας το λέμε από την αρχή.')],
+   'Νέα επιχείρηση'),
+  ('allagi-logisti', 'Αλλαγή λογιστή', '🔄', 'ΑΛΛΑΓΗ ΛΟΓΙΣΤΗ', 'Αλλαγή λογιστή, <span>χωρίς μπέρδεμα</span>',
+   'Θέλετε να αλλάξετε λογιστή; Αναλαμβάνουμε τη μετάβαση για ατομικές επιχειρήσεις και ελεύθερους επαγγελματίες, σε όλη την Ελλάδα.',
+   'Τι αναλαμβάνουμε',
+   ['Λίστα με τα αρχεία που πρέπει να πάρετε', 'Συνεννόηση με τον προηγούμενο λογιστή, αν το θέλετε', 'Καθοδήγηση για την αλλαγή εξουσιοδότησης στο myAADE', 'Έλεγχο για εκκρεμείς δηλώσεις και αποκλίσεις στο myDATA', 'Πρόγραμμα με τις επόμενες προθεσμίες σας'],
+   [TALK, ('Παραλαβή αρχείων', 'Βιβλία, δηλώσεις και ό,τι εκκρεμεί, με μια έτοιμη λίστα.'), ('Εξουσιοδότηση', 'Ανακαλείτε την παλιά και δίνετε τη νέα. Ισχύει μόλις την αποδεχθούμε.'), ('Έλεγχος', 'Κοιτάμε τι έχει υποβληθεί και τι μένει.')],
+   [('Πότε μπορώ να αλλάξω λογιστή;', 'Όποτε θέλετε. Το πιο απλό είναι στο τέλος ενός τριμήνου ΦΠΑ ή στην αρχή της χρονιάς.'),
+    ('Θα χαθεί κάποια προθεσμία;', 'Στην αρχή καταγράφουμε ποιες δηλώσεις τρέχουν και ποιος θα υποβάλει την καθεμία, ώστε να μη μείνει κάτι στη μέση.'),
+    ('Τι να ζητήσω από τον προηγούμενο λογιστή;', 'Βιβλία εσόδων-εξόδων, υποβληθείσες δηλώσεις, παραστατικά και τυχόν ρυθμίσεις οφειλών. Σας στέλνουμε πλήρη λίστα.')],
+   'Αλλαγή λογιστή'),
+]
+
 CSS = """
 :root{--pink:#E5679A;--dark:#282F37;--dark2:#353d46;--ink:#1f252b;--muted:#5b636c;--bg:#f6f5f4;--card:#fff}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -86,15 +119,20 @@ iframe{width:100%;height:320px;border:0;border-radius:20px}
 footer{background:#1b2026;color:#aab1b8;font-size:14px;padding:30px 0}footer a{color:#fff}
 .callbar{position:fixed;bottom:0;left:0;right:0;display:none;background:var(--pink);text-align:center;padding:14px;font-weight:900;color:var(--dark);text-decoration:none;z-index:20}
 .crumb{font-size:14px;color:#c9cfd5;margin-bottom:10px}.crumb a{color:#fff}
+.msg{max-width:640px}.msg label{display:block;font-weight:800;margin:14px 0 6px}
+.msg input,.msg select{width:100%;font:inherit;padding:12px 14px;border:1px solid #c5cad0;border-radius:12px;background:#fff;color:var(--ink)}
+.msg input:focus,.msg select:focus{outline:3px solid var(--pink);outline-offset:1px}
+.msg .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.msg button{font:inherit;font-weight:800;cursor:pointer;border:2px solid var(--dark);background:#fff;color:var(--dark);padding:12px 20px;border-radius:40px}
+.msg .note{font-size:14px;color:var(--muted);margin-top:12px}
 @media(max-width:760px){nav{display:none}.callbar{display:block}body{padding-bottom:52px}}
 """
 
-def org_ld():
+def org_ld(area=None):
     return {"@context": "https://schema.org", "@type": "AccountingService", "name": NAME,
             "image": f"{BASE}/og.png" if BASE else None, "telephone": TEL1L, "url": BASE or None,
             "address": {"@type": "PostalAddress", "streetAddress": "Καμβουνίων 21", "addressLocality": "Κοζάνη",
                         "postalCode": "50132", "addressRegion": "Δυτική Μακεδονία", "addressCountry": "GR"},
-            "areaServed": ["Κοζάνη", "Νομός Κοζάνης", "Δυτική Μακεδονία"], "sameAs": [IG],
+            "areaServed": area or ["Κοζάνη", "Νομός Κοζάνης", "Δυτική Μακεδονία", "Ελλάδα"], "sameAs": [IG],
             "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": s[1]}} for s in SERVICES]}
 
 def faq_ld(items):
@@ -132,11 +170,13 @@ contact = f'''<section id="epikoinonia"><div class="wrap"><h2>Επικοινων
 <iframe title="Χάρτης" loading="lazy" src="{MAP}"></iframe></div></div></section>'''
 
 cards = ''.join(f'<a class="card" href="{s[0]}.html"><div class="ic">{s[2]}</div><h3>{s[1]}</h3><p>{s[3]}</p><span class="more">Περισσότερα →</span></a>' for s in SERVICES)
+offer_cards = ''.join(f'<a class="card" href="{o[0]}.html"><div class="ic">{o[2]}</div><h3>{o[1]}</h3><p>{o[5]}</p><span class="more">Περισσότερα →</span></a>' for o in OFFERS)
 home = f'''<div class="hero"><div class="wrap"><span class="kicker">ΛΟΓΙΣΤΗΣ ΣΤΗΝ ΚΟΖΑΝΗ</span>
 <h1>Λογιστικές και φοροτεχνικές υπηρεσίες στην <span>Κοζάνη</span></h1>
 <p>Τήρηση βιβλίων, φορολογικές δηλώσεις, ΕΦΚΑ, myDATA και έναρξη επιχείρησης. Προσωπική εξυπηρέτηση και ενημέρωση για κάθε προθεσμία, πριν λήξει.</p>
 <div class="cta"><a class="btn" href="tel:{TEL1L}">📞 Καλέστε μας</a><a class="btn ghost" href="{IG}">💬 Στείλτε μήνυμα</a></div></div></div>
 <section id="ypiresies"><div class="wrap"><h2>Υπηρεσίες</h2><p class="lead">Ό,τι χρειάζεται ένας ελεύθερος επαγγελματίας, μια μικρή επιχείρηση ή ένα νοικοκυριό στην Κοζάνη.</p><div class="grid">{cards}</div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Για επιχειρήσεις σε όλη την Ελλάδα</h2><p class="lead">Εξυπηρετούμε νέες επιχειρήσεις και ελεύθερους επαγγελματίες και εξ αποστάσεως. Η πρώτη συζήτηση είναι δωρεάν.</p><div class="grid">{offer_cards}</div></div></section>
 <section class="dark" id="pos"><div class="wrap"><h2>Πώς δουλεύουμε</h2><p class="lead">Απλά και καθαρά, χωρίς εκπλήξεις.</p><div class="steps">
 <div class="step"><h3>Γνωριμία</h3><p>Ένα σύντομο ραντεβού ή τηλεφώνημα για την περίπτωσή σας.</p></div>
 <div class="step"><h3>Σαφής πρόταση</h3><p>Σας λέμε τι αναλαμβάνουμε και πόσο κοστίζει, από την αρχή.</p></div>
@@ -161,8 +201,38 @@ for slug, title, ic, desc, items, faq in SERVICES:
 {contact}'''
     page(f'{slug}.html', f'{title} Κοζάνη | {NAME}', f'{desc} Καλέστε 2461 102371.', body, [org_ld(), faq_ld(faq)])
 
+def msg_form(topic):
+    opts = ''.join(f'<option{" selected" if o[10] == topic else ""}>{o[10]}</option>' for o in OFFERS) + '<option>Κάτι άλλο</option>'
+    return f"""<section id="minima"><div class="wrap"><h2>Ζητήστε δωρεάν πρώτη συζήτηση</h2><p class="lead">Συμπληρώστε τρία πράγματα και ετοιμάζουμε το μήνυμα. Το στέλνετε εσείς με SMS ή στο Instagram.</p>
+<form class="card msg" onsubmit="return false"><label for="n">Όνομα</label><input id="n" autocomplete="given-name">
+<label for="t">Τι σας ενδιαφέρει</label><select id="t">{opts}</select>
+<label for="d">Επάγγελμα και πόλη</label><input id="d" placeholder="π.χ. γραφίστρια, Βόλος">
+<div class="cta"><a class="btn" id="sms" href="sms:{TEL2L}">Στείλτε SMS</a><button type="button" id="ig">Αντιγραφή και άνοιγμα Instagram</button></div>
+<p class="note" id="st" role="status">Η σελίδα δεν αποθηκεύει τα στοιχεία σας. Μη γράψετε ΑΦΜ ή κωδικούς.</p></form></div></section>
+<script>(function(){{var g=function(i){{return document.getElementById(i)}},s=g('sms'),st=g('st');
+function m(){{var n=g('n').value.trim(),d=g('d').value.trim();return 'Καλησπέρα σας'+(n?', με λένε '+n:'')+'. Ενδιαφέρομαι για: '+g('t').value+'.'+(d?' Επάγγελμα και πόλη: '+d+'.':'')+' Θα ήθελα τη δωρεάν πρώτη συζήτηση.'}}
+function u(){{s.href='sms:{TEL2L}?&body='+encodeURIComponent(m())}}
+['n','t','d'].forEach(function(i){{g(i).addEventListener('input',u)}});u();
+g('ig').addEventListener('click',function(){{var w=window.open('https://ig.me/m/chatzoglou_accounting','_blank'),x=m();
+var bad=function(){{st.textContent='Αντιγράψτε το μήνυμα: '+x}};
+if(navigator.clipboard)navigator.clipboard.writeText(x).then(function(){{st.textContent='Το μήνυμα αντιγράφηκε. Κάντε επικόλληση στο Instagram.'}},bad);else bad()}})}})()</script>"""
+
+for slug, title, ic, kick, h1, desc, lt, items, steps, faq, topic in OFFERS:
+    others = ''.join(f'<a class="card" href="{o[0]}.html"><div class="ic">{o[2]}</div><h3>{o[1]}</h3><span class="more">Περισσότερα →</span></a>' for o in OFFERS if o[0] != slug)
+    st = ''.join(f'<div class="step"><h3>{a}</h3><p>{b}</p></div>' for a, b in steps)
+    body = f"""<div class="hero"><div class="wrap"><div class="crumb"><a href="index.html">Αρχική</a> › {title}</div><span class="kicker">{kick}</span>
+<h1>{h1}</h1><p>{desc}</p>
+<div class="cta"><a class="btn" href="#minima">Δωρεάν πρώτη συζήτηση</a><a class="btn ghost" href="tel:{TEL2L}">📞 {TEL2}</a></div></div></div>
+<section><div class="wrap"><h2>{lt}</h2><ul class="check">{''.join(f'<li>{i}</li>' for i in items)}</ul></div></section>
+<section class="dark"><div class="wrap"><h2>Πώς γίνεται</h2><div class="steps" style="margin-top:18px">{st}</div></div></section>
+{msg_form(topic)}
+<section style="padding-top:0"><div class="wrap"><h2>Συχνές ερωτήσεις</h2>{faq_html(faq)}</div></section>
+<section class="dark"><div class="wrap"><h2>Δείτε και</h2><div class="grid" style="margin-top:18px;color:var(--ink)">{others}</div></div></section>
+{contact}"""
+    page(f'{slug}.html', f'{title} σε όλη την Ελλάδα | Νίκος Π. Χατζόγλου', desc, body, [org_ld(['Ελλάδα']), faq_ld(faq)])
+
 open(os.path.join(D, 'favicon.svg'), 'w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#282F37"/><text x="32" y="43" font-size="30" font-family="Arial" font-weight="900" text-anchor="middle" fill="#E5679A">ΝΧ</text></svg>')
-urls = ['index.html'] + [s[0] + '.html' for s in SERVICES]
+urls = ['index.html'] + [s[0] + '.html' for s in SERVICES] + [o[0] + '.html' for o in OFFERS]
 if BASE:
     open(os.path.join(D, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
         ''.join(f'<url><loc>{BASE}/{"" if u == "index.html" else u}</loc></url>' for u in urls) + '</urlset>')
